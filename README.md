@@ -1,7 +1,5 @@
-# 💡 Design Thinking Meets Code Execution 🚀
-
 <p align="center">
-  Hey there! I’m <b>KC</b> — a <b>UI/UX Designer</b> and <b>Full Stack Developer</b> who loves blending art and logic ✨
+  Hey there! I’m <b>KC</b> — a <b>UI/UX Designer</b> and <b>Full Stack Developer</b> who loves blending art and logic 
 </p>
 
 I bring ideas to life through **human-centered design** and **clean, responsive code**.
@@ -9,15 +7,14 @@ Whether it’s crafting wireframes in **Figma** or building sleek interfaces wit
 
 ---
 
-### 🛠️ My Playground
-- 🎨 Design: Figma, Design Systems, Prototyping
-- 💻 Code: React, Vite, Next.js, TypeScript, Tailwind
-- ☁️ Backend: Firebase, MongoDB
-- ⚡ Bonus: React Native & Flutter for mobile!
+- Design: Figma, Design Systems, Prototyping
+- Code: React, Vite, Next.js, TypeScript, Tailwind
+- Backend: Firebase, MongoDB
+- Bonus: React Native & Flutter for mobile!
 
 ---
 
-### 🌟 Featured Work
+###  Featured Work
 Check out my projects on my portfolio!
 🔗 [KC’s Portfolio](#)
 
@@ -31,5 +28,5 @@ Check out my projects on my portfolio!
 <p align="center">
   Thanks for stopping by!
   <br/>
-  <i>May your designs inspire and your code never break ✨</i>
+  <i>May your designs inspire and your code never break </i>
 </p>
